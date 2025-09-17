@@ -1,0 +1,21 @@
+# Python (backend)
+backend/venv/
+backend/__pycache__/
+backend/.env
+*.pyc
+
+# Node.js/React (frontend)
+tftlab/node_modules/
+tftlab/dist/
+tftlab/.env
+
+# OS/Editor files
+.DS_Store
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
